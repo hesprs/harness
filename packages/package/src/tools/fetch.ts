@@ -90,8 +90,7 @@ async function saveTemp(data: string | Uint8Array, ext: string): Promise<string>
 }
 
 export type FetchResult =
-	| { type: 'image'; value: { data: string; mimeType: string } }
-	| { type: 'text'; value: string };
+	{ type: 'image'; value: { data: string; mimeType: string } } | { type: 'text'; value: string };
 
 /**
  * Fetch one URL. `format` defaults to `extract` for HTML and PDF responses and `raw` otherwise; an

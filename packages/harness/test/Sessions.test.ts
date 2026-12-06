@@ -1,12 +1,12 @@
 import { createAppSession, registerSession } from '@/model';
 import Sessions from '@/Sessions';
 import { LEADER_ID } from '@repo/shared/contract';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { existsSync, mkdtempSync, rmSync } from 'node:fs';
 import { unlink } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import type { AppMeta, SessionRecord } from '@/model';
+import type { AppMeta } from '@/model';
 import type Session from '@/Session';
 import type { LiveSession } from '@/Sessions';
 
@@ -279,5 +279,3 @@ test('provisionPending locates the record inside the app folder; registerViewing
 		rmSync(root, { force: true, recursive: true });
 	}
 });
-
-void (undefined as SessionRecord | undefined);

@@ -1,5 +1,5 @@
 import { toolFile } from '@/tools/file/index.ts';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import type { ExtensionAPI } from '@earendil-works/pi-coding-agent';
 
 /** The model fields the GPT check reads. */

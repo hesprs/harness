@@ -8,7 +8,7 @@ import {
 	topicCascade,
 } from '@/model';
 import { LEADER_ID } from '@repo/shared/contract';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';

@@ -1,6 +1,6 @@
 import personalNote from '@/note';
 import { TALKABLE_INFO_CHANNEL } from '@repo/shared/contract';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { existsSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';

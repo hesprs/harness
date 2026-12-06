@@ -1,6 +1,6 @@
 import { makePdf } from './utils';
 import { extractHtml, fetchUrl } from '@/tools/fetch.ts';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 
 const HTML = `<!doctype html><html><head><title>Test Page</title></head>
 <body><main><article><h1>Article Title</h1><p>Some <a href="/sub">linked</a> paragraph.</p></article></main>

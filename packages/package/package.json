@@ -15,11 +15,11 @@
 		"compile": "bun --bun tsdown"
 	},
 	"dependencies": {
-		"@earendil-works/pi-agent-core": "^1.5.0",
-		"@earendil-works/pi-coding-agent": "^1.5.0",
-		"@earendil-works/pi-tui": "^1.5.0",
-		"@firecrawl/pdf-inspector": "^1.25.2",
-		"defuddle": "^0.19.6",
+		"@earendil-works/pi-agent-core": "^1.7.0",
+		"@earendil-works/pi-coding-agent": "^1.7.0",
+		"@earendil-works/pi-tui": "^1.7.0",
+		"@firecrawl/pdf-inspector": "^1.27.1",
+		"defuddle": "^0.19.13",
 		"typebox": "catalog:"
 	},
 	"devDependencies": {

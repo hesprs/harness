@@ -57,6 +57,11 @@ The `codemode` description lists tools with their TypeScript declarations, group
 
 Tool declarations in the `codemode` description, `describeTool()`, and `ALL_TOOLS` carry the tools' prompt guidelines, since the system prompt rules only cover declared tools.
 
+## Caveats
+
+1. Markdown code span uses the same backticks as TS/JS template literal. When writing markdown within a template literal, escape properly or avoid template literal when writing markdown.
+2. For complex scripts that can be reused or may fail, write a TS file then use Bash to execute the file with Bun instead of directly in codemode.
+
 ## Limits
 
 - At most two codemode workers may be alive across all sessions in one pi process; `PI_CODEMODE_MAX_WORKERS` changes the limit. A cancelled worker occupies its slot until it exits. At capacity, new scripts wait for a free worker in arrival order. A script that gets no worker within 60 seconds, or before its `timeout_ms`, fails without running.

@@ -124,7 +124,10 @@
 		"eslint/one-var": ["warn", "never"],
 		"unicorn/max-nested-calls": ["warn", { "max": 8 }],
 		"import/no-nodejs-modules": "off",
-		"unicorn/no-array-reduce": "off"
+		"unicorn/no-array-reduce": "off",
+		"unicorn/prefer-code-point": "off",
+		"eslint/no-promise-executor-return": "off",
+		"no-unsafe-class-instance-assignment":"off", // https://github.com/oxc-project/oxc/issues/30457bun
 	},
 	"env": { "builtin": true, "browser": true, "vue": true, "node": true },
 	"globals": { "Bun": "readonly", "process": "readonly" },

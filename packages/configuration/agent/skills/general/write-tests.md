@@ -36,7 +36,6 @@ Characteristics:
 - Uses public API only
 - Survives internal refactors
 - Describes WHAT, not HOW
-- One logical assertion per test
 - Flat top-level `test()` inside test files instead of nested `describe()` and `it()`.
 
 ### Bad Tests

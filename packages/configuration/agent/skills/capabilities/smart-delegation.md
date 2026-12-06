@@ -23,4 +23,6 @@ Task execution accumulates context, and context overload costs token and harms e
 
 If the execution plan is well-defined. And you can clearly resolve dependencies, maximize speed by parallelization, and ensure each agent has clear, non-overlapping scope and target. Construct a DAG and execute according to it. When spawning agents in a row, ALWAYS review before continuing delegation.
 
+When talking with sub-agents after they are spawned, keep the communication efficient with substance. Avoid pure thank/ack talks.
+
 Each agent type's model, reasoning effort, and tools come from its definition (`harness.config.ts` at CWD or `~/.pi/agent/`).

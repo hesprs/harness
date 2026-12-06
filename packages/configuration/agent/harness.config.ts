@@ -2,6 +2,7 @@
 import {
 	defineAgent,
 	defineBaseAgent,
+	mcp,
 	skill,
 	toolBash,
 	toolCodemode,
@@ -9,10 +10,9 @@ import {
 	toolFile,
 	toolFind,
 	toolGrep,
+	toolImageGen,
 	toolRead,
 	toolSearch,
-	mcp,
-	toolImageGen,
 	toolSpawn,
 } from '@hesprs/harness';
 import { resolve } from 'node:path';
@@ -85,7 +85,7 @@ defineAgent({
 			},
 		}),
 	],
-	model: 'openai/gpt-6.1-sol',
+	model: 'openai/gpt-6.2-sol',
 	name: 'chancellor',
 	prompt: chancellorPrompt,
 	thinking: 'high',

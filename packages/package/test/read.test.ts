@@ -1,7 +1,7 @@
-import { tmpRoot, makePdf } from './utils';
+import { makePdf, tmpRoot } from './utils';
 import { formatListing, readPath } from '@/tools/read.ts';
 import { formatSize } from '@earendil-works/pi-coding-agent';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { Buffer } from 'node:buffer';
 import { mkdirSync, rmSync, symlinkSync } from 'node:fs';
 import { join } from 'node:path';

@@ -19,18 +19,18 @@
 		"typebox": "catalog:"
 	},
 	"devDependencies": {
-		"@types/bun": "^1.4.4",
-		"oxlint": "^1.92.0",
-		"oxlint-tsgolint": "^7.0.2006",
+		"@types/bun": "^1.4.5",
+		"oxlint": "^1.96.0",
+		"oxlint-tsgolint": "^7.0.2009",
 		"tsdown": "^0.23.7",
-		"turbo": "^2.11.10",
+		"turbo": "^2.11.13",
 		"typescript": "^6.0.3"
 	},
 	"packageManager": "bun@1.14.4",
 	"catalog": {
-		"@earendil-works/pi-agent-core": "^1.5.0",
-		"@earendil-works/pi-coding-agent": "^1.5.0",
-		"@earendil-works/pi-tui": "^1.5.0",
-		"typebox": "^1.4.5"
+		"@earendil-works/pi-agent-core": "^1.7.0",
+		"@earendil-works/pi-coding-agent": "^1.7.0",
+		"@earendil-works/pi-tui": "^1.7.0",
+		"typebox": "^1.4.7"
 	}
 }

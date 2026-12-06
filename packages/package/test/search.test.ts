@@ -1,5 +1,5 @@
 import { searchExa } from '@/tools/search.ts';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 
 /** Minimal streamable-HTTP MCP server recording incoming requests. */
 function makeMcpServer() {

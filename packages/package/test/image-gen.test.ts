@@ -1,6 +1,6 @@
 import { tmpRoot } from './utils';
 import { imageGen, toolImageGen } from '@/tools/image-gen.ts';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { Buffer } from 'node:buffer';
 import { rmSync } from 'node:fs';
 import { join } from 'node:path';

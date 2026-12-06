@@ -1,7 +1,7 @@
 import Session from '@/Session';
 import { defineTool } from '@earendil-works/pi-coding-agent';
 import { LEADER_ID, TALKABLE_INFO_CHANNEL } from '@repo/shared/contract';
-import { test, expect } from 'bun:test';
+import { expect, test } from 'bun:test';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -172,12 +172,7 @@ test('session_start applies the agent definition: talk-only tools, extensions, m
 	const made = makeSession({
 		get: () => ({
 			description: 'd',
-			extensions: [
-				(pi: ExtensionAPI) => {
-					void pi;
-					applied.push('extension');
-				},
-			],
+			extensions: [() => applied.push('extension')],
 			model: 'zai/glm-test',
 			prompts: ['be fast'],
 			thinking: 'high',

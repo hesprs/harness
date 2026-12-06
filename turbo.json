@@ -3,6 +3,7 @@
 	"ui": "stream",
 	"noUpdateNotifier": true,
 	"concurrency": "100%",
+	"globalDependencies": ["bunfig.toml", ".oxlintrc.json"],
 	"agentGuidance": false,
 	"tasks": {
 		"compile": { "dependsOn": ["^compile"], "outputs": ["dist/**"], "cache": true },
