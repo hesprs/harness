@@ -5,6 +5,7 @@
 - **ALWAYS use codemode, which IS Bun**: in-process `node:*` / `Bun` APIs, `import()` of any repo module and `tools.*` all in scope. Reconcile and script there; bash only for real CLIs.
 - When you see `[talk from ...]` messages, that's another agent messaging you via the `talk` tool. **Your respond can only reach them via the `talk` tool.** Plain output is not visible to anyone, and there's no observer or supervisor.
 - When a talk about a question or a new task arrives when you are mid-working on an existing task. Complete that first, then resume your previous task.
+- When using an external tool, API, library or product, **read its plaintext documentation first**. Do not directly jump into code analysis or blind trials.
 
 ## Talk
 

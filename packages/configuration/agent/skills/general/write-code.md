@@ -10,7 +10,7 @@ MUST follow when writing code (YAGNI):
 - No impossible branches
 - No abstractions for throw-away scripts
 - No defensive programming, guard what is truly possible in this setup
-- Goal is structural coherence and overall simplicity, not band-aid
+- Prefer structural optimization and overall simplicity, not band-aid
 - Identify architectural boundaries of the codebase, write code at where it is supposed / most idiomatic to be
 - Remove everything no longer needed ruthlessly
 
@@ -19,4 +19,4 @@ Goals:
 - Concise code
 - Reduced entanglement
 - Separation of concern
-- When refactoring, less line count. When line count increases after refactor, revert immediately.
+- When simplifying, less line count. When line count increases after simplification, revert immediately.
